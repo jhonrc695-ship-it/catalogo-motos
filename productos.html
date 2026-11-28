@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo de motos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catálogo de motos</h1>
+  <ul>
+    <li>Moto Urbana 150 - S/ 8,900 <button onclick="agregar('Moto Urbana 150')">Agregar</button></li>
+    <li>Moto Trail 200 - S/ 11,500 <button onclick="agregar('Moto Trail 200')">Agregar</button></li>
+    <li>Scooter 110 - S/ 6,800 <button onclick="agregar('Scooter 110')">Agregar</button></li>
+  </ul>
+  <p>Motos en el carrito: <span id="contador">0</span></p>
+  <script>
+    let total = 0;
+    function agregar(nombre) {
+      total++;
+      document.getElementById('contador').textContent = total;
+      alert(nombre + ' agregada al carrito');
+    }
+  </script>
+</body>
+</html>
