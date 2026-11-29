@@ -2,17 +2,28 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Catálogo de motos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | Catálogo de motos</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Catálogo de motos</h1>
-  <ul>
-    <li>Moto Urbana 150 - S/ 8,900 <button onclick="agregar('Moto Urbana 150')">Agregar</button></li>
-    <li>Moto Trail 200 - S/ 11,500 <button onclick="agregar('Moto Trail 200')">Agregar</button></li>
-    <li>Scooter 110 - S/ 6,800 <button onclick="agregar('Scooter 110')">Agregar</button></li>
-  </ul>
-  <p>Motos en el carrito: <span id="contador">0</span></p>
+  <header>
+    <h1>Productos</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="pages/ofertas.html">Ofertas</a>
+      <a href="pages/contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <ul>
+      <li>Moto Urbana 150 - S/ 8,900 <button onclick="agregar('Moto Urbana 150')">Agregar</button></li>
+      <li>Moto Trail 200 - S/ 11,500 <button onclick="agregar('Moto Trail 200')">Agregar</button></li>
+      <li>Scooter 110 - S/ 6,800 <button onclick="agregar('Scooter 110')">Agregar</button></li>
+    </ul>
+    <p>Motos en el carrito: <span id="contador">0</span></p>
+  </main>
   <script>
     let total = 0;
     function agregar(nombre) {
